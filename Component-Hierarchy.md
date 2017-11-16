@@ -23,9 +23,12 @@ Board
 ------
 * `BoardIndexContainer` + `BoardIndex`
   * Components:
-    * `BoardIndexItem`
+    * `BoardIndexItem` + `NewBoardButton`
+      * `NewBoardForm` (rendered upon NewBoardButton click)
 * `ToolBarContainer` + `ToolbarButtons` 
     * (potential) `ToolBarSearchForm`
+
+
 
 
 
