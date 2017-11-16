@@ -10,7 +10,6 @@ Functional Component Hierarchy
 
 NavBar
 ------
-
 * `NavBar`
   * Components:
     * `SessionButtonsContainer` + `SessionButtons`
@@ -25,8 +24,17 @@ Board
   * Components:
     * `BoardIndexItem` + `NewBoardButton`
       * `NewBoardForm` (rendered upon NewBoardButton click)
+* `ListIndexContainer` + `ListIndex`
+  * Components:
+    * `ListIndexItem` (e.g. card) + `AddCardButton`
+      * `NewCardForm` (rendered upon AddCardButton click as a ListIndexItem)
+
+ToolBar
+------
 * `ToolBarContainer` + `ToolbarButtons` 
     * (potential) `ToolBarSearchForm`
+
+
 
 
 
