@@ -27,12 +27,19 @@ Board
 * `ListIndexContainer` + `ListIndex`
   * Components:
     * `ListIndexItem` (e.g. card) + `AddCardButton`
-      * `NewCardForm` (rendered upon AddCardButton click as a ListIndexItem)
+      * `NewCardForm` (optional) (rendered upon AddCardButton click as a ListIndexItem)
+
+Card Show
+------
+* `CardShowContainer`
+  * `CardForm` (incl buttons to AddMembers and ShareBoard)
 
 ToolBar
 ------
 * `ToolBarContainer` + `ToolbarButtons` 
-    * (potential) `ToolBarSearchForm`
+    * Components:
+      * `ShareBoardForm`
+
 
 
 
