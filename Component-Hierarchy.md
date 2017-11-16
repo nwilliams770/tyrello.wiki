@@ -7,13 +7,18 @@ Functional Component Hierarchy
     * `NavBar` (only to be used for Session form)
     * `MainPage`
     * `SideBar`
+
 NavBar
 ------
+
 * `NavBar`
   * Components:
     * `SessionButtonsContainer` + `SessionButtons`
-NavBar
+
+Session
 ------
+* `SessionFormContainer` + `SessionForm`
+
 
 
 
