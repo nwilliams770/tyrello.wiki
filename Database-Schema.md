@@ -13,6 +13,10 @@ Database Schema
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+* has_many :boards
+* has_many :comments
+* has_many :shared_boards // through: board_shares // source: shared_boards
+
 `boards`
 ------
 | column name | data type | details |
@@ -24,6 +28,11 @@ Database Schema
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+* `author_id` references `users`
+* has_many :lists
+
+* belongs to :user
+
 `board_shares`
 ------
 | column name | data type | details |
@@ -34,6 +43,8 @@ Database Schema
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+* `contributor_id` references `users`
+
 `lists`
 ------
 | column name | data type | details |
@@ -43,6 +54,10 @@ Database Schema
 | `board_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+* has_many :cards
+
+* belongs_to :board
 
 `cards`
 ------
@@ -56,6 +71,10 @@ Database Schema
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+* has many :comments
+
+* belongs to :list
+
 `comments`
 ------
 | column name | data type | details |
@@ -66,3 +85,7 @@ Database Schema
 | `card_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+* `author_id` references `users`
+* belongs to :user
+* belongs to :card 
