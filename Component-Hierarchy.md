@@ -52,7 +52,7 @@ Board Show
   * State: `boards[:id].lists` + lists[:id].cards
   * Components: 
     * `MemberSearchIndexContainer`
-      *`MemberSearchIndex`
+      * `MemberSearchIndex`
         * `MemberSearchItem`
     * `CurrentMembersIndex`
         * `CurrentMembersItem`
