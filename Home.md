@@ -1,6 +1,6 @@
 Welcome to the tyrello wiki!
 
-# Tyrello Proposal
+# Tyrello Design Documents
 
 + [MVP list](mvp-list)
 + [Schema](schema)
