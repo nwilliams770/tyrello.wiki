@@ -17,8 +17,11 @@ NavBar
 Session
 ------
 * `SessionFormContainer` + `SessionForm`
-  * Route: `/#/login` and `/#/signup`
+  * Route: `/#/login'
   * State: `errors.login`
+* 'SignUpFormContainer' + 'SignUpForm'
+  * Route: `/#/signup/`
+  * State: `errors.signup`
 
 ToolBar
 ------
@@ -31,7 +34,9 @@ ToolBar
 
 Boards
 ------
-* `BoardIndexContainer` + `BoardIndex` + `SharedBoardIndexContainer` + `SharedBoardIndex`
+* `BoardIndexContainer` + `BoardIndex`
+* `SharedBoardIndexContainer` + `SharedBoardIndex`
+* `EditBoardNameContainer` + `EditBoardForm`
 _Not sure whether these should be 2 separate containers. Shared board index would have be able to update independently of currentUser---e.g. if another user adds currentUser to a board, it will show on currentUsers shared board index_
   * Route: `/#/:userId/boards`
   * State: `session[:current_user].boards` + `session[currentUser.board_shares`
