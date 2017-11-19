@@ -46,6 +46,11 @@ Board Show
   * Route: `/#/:userId/boards/:boardId` (for shared boards: `/#/:authorId/boards/:boardId`)
   * State: `boards[:id].lists` + lists[:id].cards
   * Components: 
+    * `MemberSearchIndexContainer`
+      *`MemberSearchIndex`
+        * `MemberSearchItem`
+     * `CurrentMembersIndex`
+        * `CurrentMembersItem`
     * `ListItemContainer`
 _'ListItems' would just be CardItems so is it necessary to have a CardIndexContainer??_
       * `CardIndexContainer` + `CardIndex`
