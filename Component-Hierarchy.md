@@ -54,12 +54,13 @@ Board Show
     * `MemberSearchIndexContainer`
       *`MemberSearchIndex`
         * `MemberSearchItem`
-     * `CurrentMembersIndex`
+    * `CurrentMembersIndex`
         * `CurrentMembersItem`
     * `ListItemContainer`
+    * `AddListFormContainer` + `AddListForm`
 _'ListItems' would just be CardItems so is it necessary to have a CardIndexContainer??_
       * `CardIndexContainer` + `CardIndex`
-        *`CardIndexItem` + `CardFormContainer` 
+        * `CardIndexItem` + `CardFormContainer` 
 
 Card Detail (Modal on Board Show page)
 ------
