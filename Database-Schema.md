@@ -70,6 +70,7 @@ Database Schema
 | `description` | text | |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+* _design right now doesn't have descriptions on cards but I figured add it in, better to have as an option than not?_
 
 * has many :comments
 
