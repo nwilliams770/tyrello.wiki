@@ -38,7 +38,7 @@ Boards
 * `SharedBoardIndexContainer` + `SharedBoardIndex`
 * `EditBoardNameContainer` + `EditBoardForm`
 _Not sure whether these should be 2 separate containers. Shared board index would have be able to update independently of currentUser---e.g. if another user adds currentUser to a board, it will show on currentUsers shared board index_
-  * Route: `/#/:userId/boards`
+  * Route: `/#/boards`
   * State: `session[:current_user].boards` + `session[currentUser.board_shares`
   * Components:
     * `BoardIndexItem`
@@ -65,7 +65,7 @@ _'ListItems' would just be CardItems so is it necessary to have a CardIndexConta
 Card Detail (Modal on Board Show page)
 ------
 * `CardDetailContainer`
-  * Route: `/#/:userId/boards/:boardId/:cardId`
+  * Route: `/#/boards/:boardId/`
 _Something about these doesn't roots doesnt seem right but also seems strange to NOT have a nested route here because of the linear change of ownership: user ==> board ==> list ==> card_
   * State: `card[:id]` + `comments[:id]`
   * Components:
