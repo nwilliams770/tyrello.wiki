@@ -15,13 +15,13 @@ API Endpoints
 * `DELETE /api/boards/:id` `boards#destroy` - Delete board
 
 ### `lists`
-* `GET /api/boards/:boardid/lists` `lists#index` - Returns all lists for a board
+* `GET /api/lists` `lists#index` - Returns all lists for a board
 * `POST /api/lists` `lists#create` - Create new list
 * `PATCH /api/lists/:id` `lists#edit` - Rename a list
 * `DELETE /api/lists/:id` `lists#destroy` - Destroy a list
 
 ### `cards`
-* `GET /api/boards/:boardid/:listid/cards` `cards#index` - Returns all cards for a specific list for a specific board
+* `GET /api/cards` `cards#index` - Returns all cards for a specific list for a specific board
 * `GET /api/cards/:id` `cards#show` - Returns a specific card
 * `POST /api/cards/` `cards#create` - Create a card
 * `PATCH /api/cards/:id` `cards#edit` - Edit a card
